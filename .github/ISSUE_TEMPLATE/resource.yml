@@ -1,0 +1,23 @@
+name: Suggest or correct a resource
+description: Propose a technical resource or report an outdated entry.
+title: "[Resource]: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Canonical URL
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+    validations:
+      required: true
+  - type: textarea
+    id: justification
+    attributes:
+      label: Technical value or issue
+      description: Explain the use case, maintenance, licensing or proposed correction.
+    validations:
+      required: true
